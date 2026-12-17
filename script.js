@@ -25,6 +25,41 @@ const LINKS = {
    confidential: true adds a note that client details are withheld. */
 const PROJECTS = [
   {
+    id: "fortigate-lab",
+    thumb: "images/lab-fortigate-thumb.jpg",
+    type: "Home Lab",
+    status: "Completed",
+    category: "Firewall",
+    title: "FortiGate Small Office Internet Gateway Lab",
+    summary: "Built a small office network protected by a FortiGate firewall in EVE-NG: DHCP, source NAT, a least-privilege internet policy, web filtering and full logging, with every step verified and one fault broken and fixed on purpose.",
+    metric: "FortiOS <strong>7.4</strong> · <strong>3</strong> test clients · break-and-fix tested",
+    tags: ["FortiGate", "FortiOS", "Firewall policy", "NAT", "Web filtering", "EVE-NG"],
+    what: "A hands-on lab, built while studying for Fortinet NSE 4, where a FortiGate VM acts as the internet gateway for a small office LAN with Windows, Linux and VPCS clients.",
+    why: "",
+    objective: "Give LAN users safe internet access through a FortiGate, control what they can reach, log everything, and prove each step works with the FortiGate's own troubleshooting tools.",
+    tools: ["FortiGate VM (FortiOS 7.4.13)", "EVE-NG on VMware Workstation", "FortiOS GUI & CLI", "diagnose sniffer packet", "diagnose debug flow", "Windows, Debian & VPCS clients"],
+    did: [
+      "Deployed a FortiGate VM in EVE-NG and set up WAN (DHCP) and LAN interfaces with roles and aliases",
+      "Ran a DHCP server for the LAN and used the default route learned from the WAN",
+      "Wrote a least-privilege LAN-to-Internet policy (HTTP, HTTPS, DNS and ICMP only) with source NAT and logging",
+      "Blocked social media with a web filter profile and certificate inspection, and tested it from a client",
+      "Hardened admin access with a personal admin account and trusted hosts",
+      "Verified traffic with forward traffic logs, the packet sniffer and debug flow",
+      "Broke the network on purpose by disabling NAT, then diagnosed the root cause with the sniffer and fixed it"
+    ],
+    skills: ["FortiGate configuration (GUI & CLI)", "Firewall policy design & least privilege", "Source NAT", "Web filtering & SSL inspection", "Structured troubleshooting"],
+    outcome: "A working, fully documented FortiGate gateway: all three clients reached the internet through the policy, blocked sites were stopped, and the NAT fault was found and fixed using the sniffer and debug flow.",
+    relevance: "",
+    evidence: { github: "https://github.com/Zone88-bot/FortiGate-Small-Office-Lab", screenshots: "#gallery", writeup: "https://github.com/Zone88-bot/FortiGate-Small-Office-Lab#readme", demo: "", docs: "" },
+    gallery: [
+      { src: "images/lab-fgt-diagram.png", caption: "Lab network diagram: FortiGate between the office LAN and the internet" },
+      { src: "images/lab-fgt-policy.png", caption: "LAN-to-Internet policy: least privilege, source NAT, web filter and logging" },
+      { src: "images/lab-fgt-sniffer.png", caption: "Packet sniffer: private address translated to the WAN address (source NAT)" },
+      { src: "images/lab-fgt-debugflow.png", caption: "Debug flow: route lookup, policy match and NAT for one packet" },
+      { src: "images/lab-fgt-breakfix.png", caption: "Break and fix: NAT re-enabled and replies returning to the client" }
+    ]
+  },
+  {
     id: "enterprise-network",
     thumb: "images/ni-topology.jpg",
     cardImage: "images/ni-topology-card.jpg",   // faint background on the project card
@@ -74,7 +109,7 @@ const PROJECTS = [
     category: "Vulnerability Mgmt",
     title: "Vulnerability Assessment: Telecom Server Project (Thailand)",
     summary: "Ran advanced Nessus scans across production servers for a major Thai telecom operator's server installation project, and turned the results into reports the team used to fix issues before handover.",
-    metric: "Advanced Nessus scans · <strong>PDF + HTML</strong> reports",
+    metric: "<strong>150+</strong> critical & high findings · <strong>90%</strong> risk reduced",
     tags: ["Nessus", "Vulnerability assessment", "Scan policies", "Reporting"],
     confidential: true,
     what: "As a Network and Security Engineer at ZTE (Nov 2025 to present), I ran vulnerability assessments with Tenable Nessus for a major Thai telecom operator's server installation project.",
@@ -85,10 +120,11 @@ const PROJECTS = [
       "Configured advanced Nessus scan policies to check for service exposures, missing patches and misconfigurations",
       "Ran scans across the production servers in the server installation project",
       "Exported the results as PDF and HTML reports for the project team",
-      "Supported remediation so findings were fixed before handover"
+      "Identified and categorised 150+ critical and high findings",
+      "Coordinated remediation with the engineering team so findings were fixed before handover"
     ],
     skills: ["Vulnerability scanning", "Scan policy configuration", "Reading CVEs and severity ratings", "Reporting technical risk to a project team"],
-    outcome: "The scan reports gave the project team a clear list of issues to fix, supporting remediation before the servers were handed over to the client.",
+    outcome: "150+ critical and high findings identified, overall infrastructure risk reduced by 90%, and zero critical findings at handover.",
     relevance: "SOC analysts use vulnerability data every day to judge whether an alert matters: an exploit attempt against an unpatched host is far more urgent than one against a patched host.",
     evidence: { github: "", screenshots: "", writeup: "", demo: "", docs: "" }
   },
@@ -100,7 +136,7 @@ const PROJECTS = [
     category: "Hardening",
     title: "Hardening 200+ Production Servers",
     summary: "Applied hardening standards across 200+ production servers for a major Thai telecom operator: SSH key authentication, fewer services, stronger password policies and tighter file permissions.",
-    metric: "<strong>200+</strong> servers hardened",
+    metric: "<strong>200+</strong> servers · <strong>100%</strong> compliance at handover",
     tags: ["System hardening", "SSH key authentication", "CIS Benchmarks", "Access control"],
     confidential: true,
     what: "Security hardening of 200+ production servers at ZTE for a major Thai telecom operator's server installation project, reducing the attack surface by tightening authentication, services and access.",
@@ -115,7 +151,7 @@ const PROJECTS = [
       "Wrote server hardening records for UAT reports, later used as operational standards by site implementation teams"
     ],
     skills: ["Server security configuration", "Attack-surface reduction", "Working at scale and consistently", "Security documentation"],
-    outcome: "200+ production servers hardened to a consistent standard. My hardening records went into the UAT reports and became operational standards across site implementation teams.",
+    outcome: "200+ production servers hardened to a consistent standard, reaching 100% compliance before handover. My hardening records went into the UAT reports and became operational standards across site implementation teams.",
     relevance: "Knowing what a hardened server looks like helps an analyst spot drift: a new open port, a re-enabled service or a changed permission is often the first sign of compromise.",
     evidence: { github: "", screenshots: "", writeup: "", demo: "", docs: "" }
   },
@@ -176,6 +212,25 @@ const CERTIFICATIONS = [
     image: "images/cert-comptia-security-plus.jpg"
   },
   {
+    name: "Fortinet NSE 4: Certified in FortiOS",
+    issuer: "Fortinet",
+    date: "Certified Dec 2026 · valid to Dec 2028",
+    why: "Proves hands-on skill configuring and troubleshooting FortiGate firewalls, the core of firewall engineering work.",
+    areas: ["FortiGate firewall policy", "NAT & routing", "VPN", "Security profiles", "Troubleshooting"],
+    link: "https://training.fortinet.com/admin/tool/certificate/index.php",
+    linkLabel: "Verify at Fortinet",
+    image: "images/cert-fortinet-nse4.jpg"
+  },
+  {
+    name: "Cyber Security 101 (SEC1)",
+    issuer: "TryHackMe",
+    date: "Certified Nov 2026",
+    why: "An assessed, hands-on certification across the core areas of cyber security, building on my SEC0 foundation.",
+    areas: ["Networking & security", "Defensive security", "Offensive security basics", "Security tools"],
+    link: "",
+    image: "images/cert-tryhackme-sec1.jpg"
+  },
+  {
     name: "Network Security Fundamentals",
     issuer: "Palo Alto Networks",
     date: "Completed Mar 2026",
@@ -226,12 +281,12 @@ const CERTIFICATIONS = [
   },
   {
     compact: true,
-    name: "Fortinet NSE 3: Network Security Associate",
-    issuer: "Fortinet",
+    name: "Cisco CCNP Enterprise (ENCOR 350-401)",
+    issuer: "Cisco",
     date: "In progress",
     inProgress: true,
-    why: "Builds on my enterprise firewall experience with Fortinet's security products, widely used in enterprise networks.",
-    areas: ["Fortinet security products", "Threat landscape", "Network security solutions"],
+    why: "Builds on my CCNA with advanced enterprise routing, switching and network security.",
+    areas: ["Enterprise architecture", "Advanced routing", "Network security"],
     link: "",
     image: ""
   }

@@ -9,7 +9,7 @@ My personal portfolio website: projects, hands-on labs and certifications from 3
 
 ## About
 
-Network and security engineer with experience in enterprise network infrastructure, Equinix and Telin-3 data centre operations, hardening 200+ production servers and Nessus vulnerability assessments. Holds CompTIA Security+ and CCNA, plus a BSc (Hons) in Cybersecurity and Networks from MDIS Singapore.
+Network and security engineer with experience in enterprise network infrastructure, Equinix and Telin-3 data centre operations, hardening 200+ production servers and Nessus vulnerability assessments. Holds CompTIA Security+, Fortinet NSE 4 and CCNA, plus a BSc (Hons) in Cybersecurity and Networks from MDIS Singapore.
 
 ## What's on the site
 
@@ -19,11 +19,12 @@ Network and security engineer with experience in enterprise network infrastructu
 | **About Me** | Background, what I enjoy and what I'm currently learning |
 | **Projects** | Real-world and university projects. Click a card to see the objective, tools, what I did, skills, outcome and evidence |
 | **Hands-on Labs** | TryHackMe progress: 119 rooms completed, Gold League (top 5%) |
-| **Certifications** | CompTIA Security+, Palo Alto Networks Network Security Fundamentals, CCNA, AWS Security Fundamentals, Google Cybersecurity, TryHackMe SEC0 and Fortinet NSE 3 (in progress) |
+| **Certifications** | CompTIA Security+, Fortinet NSE 4 (FortiOS), Palo Alto Networks Network Security Fundamentals, CCNA, AWS Security Fundamentals, Google Cybersecurity, TryHackMe SEC1 (Cyber Security 101), TryHackMe SEC0 and Cisco CCNP Enterprise (in progress) |
 | **Hire Me** | Contact details and a downloadable CV |
 
 ### Projects
 
+- **FortiGate Small Office Internet Gateway Lab**: a FortiGate firewall in EVE-NG with DHCP, source NAT, a least-privilege policy, web filtering, logging and a break-and-fix test ([repository](https://github.com/Zone88-bot/FortiGate-Small-Office-Lab))
 - **Multi-Site Enterprise Network: Design & Build (IPv6)**: a dual-ISP IPv6 network linking four UK sites, built and tested in Cisco Packet Tracer ([repository](https://github.com/Zone88-bot/Network-Infrastructure-01))
 - **Vulnerability Assessment: Telecom Server Project (Thailand)**: Nessus scans and reporting before server handover
 - **Hardening 200+ Production Servers**: SSH key authentication, service reduction, password policies and file permissions

@@ -639,3 +639,7 @@ a.evidence-btn:hover { border-color: var(--blue); }
 .cert-card.compact::before { background: var(--border); height: 2px; }
 
 .evidence-empty { color: var(--muted); font-size: .9rem; font-style: italic; }
+
+.cert-badges .badge-logo.logo-fortinet { height: 9px; }
+#modal-content .cert-thumb { background: #0a1a33; }
+#modal-content .cert-thumb img { object-fit: contain; object-position: center; background: #0a1a33; }
