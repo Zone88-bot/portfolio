@@ -52,31 +52,6 @@ Features: animated network background, typing title, project carousel with detai
 └── .gitignore               # keeps local backup folders out of the repository
 ```
 
-## Updating the content
-
-Most content lives at the top of **`script.js`**, so you rarely need to touch the layout:
-
-| To change… | Edit |
-|---|---|
-| GitHub, LinkedIn, TryHackMe, email or CV links | `LINKS` |
-| Projects | `PROJECTS` (`thumb` = card image, `evidence` = links shown in the project view) |
-| TryHackMe stats, areas and tools | `LEARNING` |
-| Certifications | `CERTIFICATIONS` (`compact: true` shows a smaller card) |
-
-**Adding evidence to a project:** paste a link into that project's `evidence` line. Buttons only appear for evidence that has a link:
-
-```js
-evidence: { github: "https://github.com/Zone88-bot/your-repo", screenshots: "", writeup: "", demo: "", docs: "" }
-```
-
-Hero, About Me and contact text are in **`index.html`**. Colours are defined at the top of **`style.css`** (`--bg`, `--violet`, `--blue`).
-.
-
-## Deploy
-
-1. Push the files to this repository.
-2. Go to **Settings → Pages**, choose the **main** branch and the **/(root)** folder, then **Save**.
-3. The site updates automatically within a minute or two after each push.
 
 ## Contact
 
