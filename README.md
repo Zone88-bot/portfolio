@@ -70,10 +70,7 @@ evidence: { github: "https://github.com/Zone88-bot/your-repo", screenshots: "", 
 ```
 
 Hero, About Me and contact text are in **`index.html`**. Colours are defined at the top of **`style.css`** (`--bg`, `--violet`, `--blue`).
-
-## Run it locally
-
-No installation needed. Download or clone the repository and open `index.html` in a browser. After changes, press **Ctrl + F5** (Windows) or **Cmd + Shift + R** (Mac) to reload without the cache.
+.
 
 ## Deploy
 
